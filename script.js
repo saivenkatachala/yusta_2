@@ -2,7 +2,7 @@
   YUSTA MAKEOVER — configuration
   Paste your deployed Google Apps Script Web App URL below.
 */
-const GOOGLE_SCRIPT_URL = "YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL";
+const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwRLLaJK5fnL1_Ug9o0_Kj0oP7ZABbSmTolJhIBFdzi6YlFIY5JQCDuFu_txcMM57Vk/exec";
 
 /* ---------------- NAVIGATION ---------------- */
 const menuToggle = document.getElementById("menuToggle");
