@@ -10,11 +10,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="1.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="scroll-progress" id="scrollProgress"></div>
-  <div class="announcement">✨ Make every moment unforgettable <span>•</span> Bridal &amp; Event Appointments Now Open</div>
+  <div class="announcement">✨ Make every moment unforgettable <span>•</span> Appointments now open</div>
 
   <header class="site-header">
     <a class="brand" href="#home" aria-label="Yusta Makeover home">
@@ -24,11 +24,11 @@
     <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
     <nav id="mainNav">
       <a href="#home">Home</a>
-      <a href="#services">Services</a>
+      <a href="#services">Our Services</a>
       <a href="#packages">Packages</a>
-      <a href="#showcase">Showcase</a>
+      <a href="#showcase">Looks</a>
+      <a href="#about">About Us</a>
       <a href="#gallery">Gallery</a>
-      <a href="#faq">FAQ</a>
       <a href="https://www.instagram.com/yusta_makeover/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
       <a class="nav-book" href="#booking">Book Appointment <span>↗</span></a>
     </nav>
@@ -74,7 +74,7 @@
       </div>
     </section>
 
-    <!-- ABOUT + TRUST HIGHLIGHTS -->
+    <!-- ABOUT US + TRUST BAR -->
     <section class="intro section-pad" id="about">
       <div class="intro-kicker"><span class="ornament">✦</span> A LITTLE ABOUT YUSTA</div>
       <div class="intro-grid">
@@ -109,20 +109,21 @@
       </div>
     </section>
 
+    <!-- BEAUTY RIBBON -->
     <div class="beauty-ribbon" aria-label="Beauty and elegance">
       <div class="ribbon-track">
         <span>BRIDAL BEAUTY</span><b>✦</b><span>GLOW WITH CONFIDENCE</span><b>✦</b><span>YOUR MOMENT, YOUR MAGIC</span><b>✦</b><span>BRIDAL BEAUTY</span><b>✦</b><span>GLOW WITH CONFIDENCE</span><b>✦</b>
       </div>
     </div>
 
-    <!-- SERVICES WITH CATEGORY FILTER TABS -->
+    <!-- SERVICES WITH CATEGORY FILTERS -->
     <section class="services section-pad" id="services">
       <div class="section-heading">
         <div>
           <p class="eyebrow">OUR BEAUTY MENU</p>
           <h2>Services made <em>for you</em></h2>
         </div>
-        <p>Filter by category and tap any services you’d like — they’ll be added to your booking list automatically.</p>
+        <p>Choose one service or combine your favourites. Tap any card to add it to your booking.</p>
       </div>
 
       <div class="service-filters" role="tablist" aria-label="Filter services by category">
@@ -134,7 +135,7 @@
 
       <div class="service-grid" id="serviceGrid">
         <article class="service-card featured" data-category="bridal">
-          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=85" alt="Bridal makeup look">
+          <img src="make.png">
           <div class="service-number">01</div>
           <div class="service-info">
             <span>THE BIG DAY</span>
@@ -145,7 +146,7 @@
         </article>
 
         <article class="service-card" data-category="bridal nails-mehendi">
-          <img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=900&q=85" alt="Traditional mehendi design">
+          <img src="mka1.png" alt="Traditional mehendi design">
           <div class="service-number">02</div>
           <div class="service-info">
             <span>TRADITIONAL ART</span>
@@ -156,7 +157,7 @@
         </article>
 
         <article class="service-card" data-category="hair-skin">
-          <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=85" alt="Relaxing facial treatment">
+          <img src="Facial.jpeg" alt="Relaxing facial treatment">
           <div class="service-number">03</div>
           <div class="service-info">
             <span>SKINCARE</span>
@@ -167,7 +168,7 @@
         </article>
 
         <article class="service-card" data-category="hair-skin">
-          <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=900&q=85" alt="Beauty and skincare products">
+          <img src="Wax.jpeg" alt="Beauty and skincare products">
           <div class="service-number">04</div>
           <div class="service-info">
             <span>SMOOTH &amp; SILKY</span>
@@ -178,7 +179,7 @@
         </article>
 
         <article class="service-card" data-category="hair-skin">
-          <img src="https://images.unsplash.com/photo-1583001809873-a128495da465?auto=format&fit=crop&w=900&q=85" alt="Eyebrow beauty treatment">
+          <img src="eye.jpeg" alt="Eyebrow beauty treatment">
           <div class="service-number">05</div>
           <div class="service-info">
             <span>PERFECTLY DEFINED</span>
@@ -189,7 +190,7 @@
         </article>
 
         <article class="service-card" data-category="nails-mehendi hair-skin">
-          <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=900&q=85" alt="Pedicure and manicure">
+          <img src="pm.jpeg" alt="Pedicure and manicure">
           <div class="service-number">06</div>
           <div class="service-info">
             <span>PAMPER YOURSELF</span>
@@ -200,7 +201,7 @@
         </article>
 
         <article class="service-card" data-category="hair-skin">
-          <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=85" alt="Hair styling at salon">
+          <img src="hc.png" alt="Hair styling at salon">
           <div class="service-number">07</div>
           <div class="service-info">
             <span>FRESH NEW LOOK</span>
@@ -211,7 +212,7 @@
         </article>
 
         <article class="service-card" data-category="hair-skin">
-          <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=900&q=85" alt="Long straight hairstyle">
+          <img src="hs.jpeg" alt="Long straight hairstyle">
           <div class="service-number">08</div>
           <div class="service-info">
             <span>SLEEK FINISH</span>
@@ -222,7 +223,7 @@
         </article>
 
         <article class="service-card" data-category="nails-mehendi">
-          <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=85" alt="Nail art design">
+          <img src="nail.jpeg" alt="Nail art design">
           <div class="service-number">09</div>
           <div class="service-info">
             <span>CREATIVE DETAILS</span>
@@ -233,7 +234,7 @@
         </article>
 
         <article class="service-card" data-category="bridal">
-          <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=900&q=85" alt="Traditional jasmine hair garland">
+          <img src="pj.jpeg" alt="Traditional jasmine hair garland">
           <div class="service-number">10</div>
           <div class="service-info">
             <span>TRADITIONAL BEAUTY</span>
@@ -303,7 +304,7 @@
       <div class="section-heading">
         <div>
           <p class="eyebrow">FEATURED PORTFOLIO</p>
-          <h2>Signature <em>Looks Slider</em></h2>
+          <h2>Signature <em>Looks</em></h2>
         </div>
         <div class="slider-controls">
           <button class="slider-btn" id="showcasePrev" type="button" aria-label="Previous slide">←</button>
@@ -324,7 +325,7 @@
           </article>
 
           <article class="showcase-slide">
-            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1600&q=85" alt="Soft glam reception makeup">
+            <img src="Facial.jpeg" alt="Soft glam reception makeup">
             <div class="showcase-overlay">
               <span>02 / RECEPTION ELEGANCE</span>
               <h3>Dewy Evening Soft Glam</h3>
@@ -344,7 +345,7 @@
           </article>
 
           <article class="showcase-slide">
-            <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1600&q=85" alt="Bespoke bridal nail art">
+            <img src="nail.jpeg" alt="Bespoke bridal nail art">
             <div class="showcase-overlay">
               <span>04 / FINISHING TOUCHES</span>
               <h3>Bespoke Gel Nail Art</h3>
@@ -357,6 +358,7 @@
       </div>
     </section>
 
+    <!-- QUOTE BAND -->
     <section class="quote-band">
       <span>✦</span>
       <p>“Beauty begins the moment you decide to be yourself.”</p>
@@ -396,6 +398,7 @@
       </div>
     </section>
 
+    <!-- LOCATIONS STRIP -->
     <section class="locations-strip" aria-label="Service locations">
       <span class="location-icon">⌖</span>
       <div>
@@ -412,39 +415,39 @@
           <p class="eyebrow">A GLIMPSE OF OUR WORLD</p>
           <h2>Moments of <em>beauty</em></h2>
         </div>
-        <p>Hover for a golden glow or tap any look to view full-screen.</p>
+        <p>Every look tells a story. Hover for a golden glow or tap any photo to view full-screen.</p>
       </div>
 
       <div class="gallery-bento" id="galleryGrid">
         <figure class="gallery-item tall" data-caption="Radiant Bridal Glow — Vijayawada">
-          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=900&q=85" alt="Bridal makeup portrait">
+          <img src="mk2.jpeg" alt="Makeup portrait">
           <figcaption><span>Bridal Glow</span><b>Tap to view</b></figcaption>
           <a class="reel-badge" href="https://www.instagram.com/yusta_makeover/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">▶ Watch on Instagram</a>
         </figure>
 
         <figure class="gallery-item" data-caption="Wedding Celebration Look — Mangalagiri">
-          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=85" alt="Wedding celebration look">
+          <img src="wa.jpeg" alt="Wedding celebration">
           <figcaption><span>Wedding Artistry</span><b>Tap to view</b></figcaption>
         </figure>
 
-        <figure class="gallery-item" data-caption="Soft Glam Editorial Detail">
-          <img src="https://images.unsplash.com/photo-1596704017254-9b121068fb31?auto=format&fit=crop&w=900&q=85" alt="Beauty makeup detail">
+        <figure class="gallery-item" data-caption="Soft Glam Makeup Detail">
+          <img src="Facial.jpeg" alt="Beauty makeup detail">
           <figcaption><span>Soft Glam</span><b>Tap to view</b></figcaption>
         </figure>
 
         <figure class="gallery-item" data-caption="Intricate Bridal Mehendi Art">
-          <img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=900&q=85" alt="Bridal mehendi detail">
+          <img src="mhe.png" alt="Bridal mehendi detail">
           <figcaption><span>Bridal Mehendi</span><b>Tap to view</b></figcaption>
           <a class="reel-badge" href="https://www.instagram.com/yusta_makeover/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">▶ Watch on Instagram</a>
         </figure>
 
         <figure class="gallery-item" data-caption="Traditional Poola Jadalu &amp; Styling">
-          <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=900&q=85" alt="Traditional jasmine hair garland">
+          <img src="pjs2.jpg" alt="Traditional jasmine hair garland">
           <figcaption><span>Poola Jadalu</span><b>Tap to view</b></figcaption>
         </figure>
 
-        <figure class="gallery-item wide" data-caption="Custom Gel Nail Art &amp; Bridal Manicure — Guntur">
-          <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1000&q=85" alt="Bridal nail art design">
+        <figure class="gallery-item" data-caption="Custom Gel Nail Art &amp; Bridal Manicure — Guntur">
+          <img src="nail.jpeg" alt="Bridal nail art design">
           <figcaption><span>Bespoke Nail Art</span><b>Tap to view</b></figcaption>
         </figure>
       </div>
@@ -511,7 +514,7 @@
         <div class="faq-intro">
           <p class="eyebrow">GOOD TO KNOW</p>
           <h2>Frequently asked <em>questions</em></h2>
-          <p>Quick answers about bookings, venue travel, and preparation. Have another question? Message us anytime on WhatsApp.</p>
+          <p>Quick answers about bookings, venue travel, and preparation. Have another question? Reach out anytime.</p>
         </div>
         <div class="faq-list" id="faqList">
           <div class="faq-item open">
@@ -530,7 +533,7 @@
               <b>+</b>
             </button>
             <div class="faq-a">
-              <p>Yes! Our team travels to wedding venues, hotels, and homes across Mangalagiri, Vijayawada, and Guntur. Simply choose your preferred location in the booking form below.</p>
+              <p>Yes! Our team travels to wedding venues, hotels, and homes across Mangalagiri, Vijayawada, and Guntur. Simply select your preferred location in the booking form below.</p>
             </div>
           </div>
 
@@ -540,7 +543,7 @@
               <b>+</b>
             </button>
             <div class="faq-a">
-              <p>Absolutely. Once you send your booking request on WhatsApp, we’ll discuss your outfits, skin type, jewellery, and hair preferences, and arrange a trial session if needed.</p>
+              <p>Absolutely. Once you submit your booking request, we’ll contact you to discuss your outfits, skin type, jewellery, and hair preferences, and arrange a trial session if needed.</p>
             </div>
           </div>
 
@@ -550,86 +553,85 @@
               <b>+</b>
             </button>
             <div class="faq-a">
-              <p>No online payment is taken on this website. After you submit your request, we’ll share a tailored quote on WhatsApp based on your selected services and location, and confirm your date with a small booking advance.</p>
+              <p>No online payment is taken on this website. After you submit your request, our team will reach out with a tailored quote based on your selected services and location, and confirm your date with a small booking advance.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- BOOKING SECTION -->
+    <!-- SIMPLE, USER-FRIENDLY BOOKING SECTION -->
     <section class="booking-section section-pad" id="booking">
-      <div class="booking-intro">
-        <p class="eyebrow light">YOUR MOMENT STARTS HERE</p>
-        <h2>Let’s make you<br><em>feel amazing.</em></h2>
-        <p>Share a few details and your preferred services. We’ll connect with you on WhatsApp to confirm availability, pricing and payment.</p>
-        <div class="booking-points">
-          <span>✦ Personalised appointment</span>
-          <span>✦ Multiple services in one booking</span>
-          <span>✦ Studio &amp; venue service available</span>
-          <span>✦ Instant confirmation through WhatsApp</span>
-        </div>
-      </div>
-
-      <form class="booking-form" id="bookingForm">
-        <div class="form-top"><span>01 / APPOINTMENT REQUEST</span><span class="form-star">✦</span></div>
-        <h3>Book your appointment</h3>
-        <p class="form-sub">Fields marked * are required.</p>
-
-        <div class="field-row">
-          <label>Your name *<input type="text" name="name" placeholder="Enter your full name" required maxlength="80"></label>
-          <label>Phone number *<input type="tel" name="phone" placeholder="10-digit mobile number" required pattern="[0-9+\-\s]{10,15}"></label>
+      <div class="booking-shell">
+        <div class="booking-header">
+          <p class="eyebrow light">YOUR MOMENT STARTS HERE</p>
+          <h2>Book your <em>appointment</em></h2>
+          <p>Quick 30-second request — our team will contact you shortly to confirm availability and pricing.</p>
         </div>
 
-        <div class="field-row">
-          <label>Preferred date *<input type="date" name="date" id="bookingDate" required></label>
-          <label>Preferred time *
-            <select name="time" required>
-              <option value="">Select a time</option>
-              <option>Early Morning (4 AM – 9 AM)</option>
-              <option>Morning (9 AM – 12 PM)</option>
-              <option>Afternoon (12 PM – 3 PM)</option>
-              <option>Evening (3 PM – 7 PM)</option>
-              <option>Flexible / Discuss with me</option>
-            </select>
+        <form class="booking-form" id="bookingForm">
+          <div class="field-row">
+            <label>Your name *
+              <input type="text" name="name" placeholder="Enter your full name" required maxlength="80">
+            </label>
+            <label>Phone number *
+              <input type="tel" name="phone" placeholder="10-digit mobile number" required pattern="[0-9+\-\s]{10,15}">
+            </label>
+          </div>
+
+          <div class="field-row three-col">
+            <label>Preferred date *
+              <input type="date" name="date" id="bookingDate" required>
+            </label>
+            <label>Preferred time *
+              <select name="time" required>
+                <option value="">Select a time</option>
+                <option>Early Morning (4 AM – 9 AM)</option>
+                <option>Morning (9 AM – 12 PM)</option>
+                <option>Afternoon (12 PM – 3 PM)</option>
+                <option>Evening (3 PM – 7 PM)</option>
+                <option>Flexible / Discuss with me</option>
+              </select>
+            </label>
+            <label>Location *
+              <select name="location" required>
+                <option value="">Select location</option>
+                <option>Mangalagiri</option>
+                <option>Vijayawada</option>
+                <option>Guntur</option>
+                <option>Venue / Home Service</option>
+              </select>
+            </label>
+          </div>
+
+          <fieldset class="chip-fieldset">
+            <legend>Choose your services * <span class="selected-count" id="selectedCount">0 selected</span></legend>
+            <div class="service-chips" id="serviceOptions">
+              <label class="chip"><input type="checkbox" name="services" value="Bridal Makeup"><span>Bridal Makeup</span></label>
+              <label class="chip"><input type="checkbox" name="services" value="Mehendi"><span>Mehendi</span></label>
+              <label class="chip"><input type="checkbox" name="services" value="Facial"><span>Facial</span></label>
+              <label class="chip"><input type="checkbox" name="services" value="Wax"><span>Wax</span></label>
+              <label class="chip"><input type="checkbox" name="services" value="Eyebrows"><span>Eyebrows</span></label>
+              <label class="chip"><input type="checkbox" name="services" value="Pedicure & Manicure"><span>Pedicure &amp; Manicure</span></label>
+              <label class="chip"><input type="checkbox" name="services" value="Hair Cuts"><span>Hair Cuts</span></label>
+              <label class="chip"><input type="checkbox" name="services" value="Hair Straightening"><span>Hair Straightening</span></label>
+              <label class="chip"><input type="checkbox" name="services" value="Nail Arts"><span>Nail Arts</span></label>
+              <label class="chip"><input type="checkbox" name="services" value="Poola Jadalu"><span>Poola Jadalu</span></label>
+            </div>
+          </fieldset>
+
+          <label class="full-label">Any special request? <small>(Optional)</small>
+            <input type="text" name="notes" id="bookingNotes" placeholder="Tell us about your event, preferred look or venue...">
           </label>
-        </div>
 
-        <fieldset class="location-fieldset">
-          <legend>Service location *</legend>
-          <div class="location-pills">
-            <label><input type="radio" name="location" value="Mangalagiri" required><span>Mangalagiri</span></label>
-            <label><input type="radio" name="location" value="Vijayawada"><span>Vijayawada</span></label>
-            <label><input type="radio" name="location" value="Guntur"><span>Guntur</span></label>
-            <label><input type="radio" name="location" value="Venue / Home Service"><span>Venue / Home Service</span></label>
-          </div>
-        </fieldset>
-
-        <fieldset>
-          <legend>Choose your services * <small>(Select one or more)</small></legend>
-          <div class="service-options" id="serviceOptions">
-            <label><input type="checkbox" name="services" value="Bridal Makeup"><span>Bridal Makeup</span></label>
-            <label><input type="checkbox" name="services" value="Mehendi"><span>Mehendi</span></label>
-            <label><input type="checkbox" name="services" value="Facial"><span>Facial</span></label>
-            <label><input type="checkbox" name="services" value="Wax"><span>Wax</span></label>
-            <label><input type="checkbox" name="services" value="Eyebrows"><span>Eyebrows</span></label>
-            <label><input type="checkbox" name="services" value="Pedicure & Manicure"><span>Pedicure &amp; Manicure</span></label>
-            <label><input type="checkbox" name="services" value="Hair Cuts"><span>Hair Cuts</span></label>
-            <label><input type="checkbox" name="services" value="Hair Straightening"><span>Hair Straightening</span></label>
-            <label><input type="checkbox" name="services" value="Nail Arts"><span>Nail Arts</span></label>
-            <label><input type="checkbox" name="services" value="Poola Jadalu"><span>Poola Jadalu</span></label>
-          </div>
-        </fieldset>
-
-        <label class="full-label">Any special request?
-          <textarea name="notes" id="bookingNotes" rows="3" placeholder="Tell us about your event, preferred look or anything we should know..."></textarea>
-        </label>
-
-        <label class="consent"><input type="checkbox" required> <span>I agree to be contacted about this appointment.</span></label>
-        <button class="btn btn-submit btn-shimmer" type="submit">Send booking request on WhatsApp <span>↗</span></button>
-        <p class="privacy-note">No online payment is collected here. We’ll discuss service prices, availability and payment securely with you on WhatsApp.</p>
-        <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
-      </form>
+          <button class="btn btn-submit btn-shimmer" id="submitBtn" type="submit">
+            <span class="btn-label">Confirm &amp; Book Appointment</span>
+            <span class="btn-icon">↗</span>
+          </button>
+          <p class="privacy-note">No online payment is collected here. We’ll contact you directly to confirm service prices, availability and payment.</p>
+          <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
+        </form>
+      </div>
     </section>
   </main>
 
@@ -643,9 +645,8 @@
     <div class="footer-links">
       <a href="#services">Services</a>
       <a href="#packages">Packages</a>
-      <a href="#showcase">Showcase</a>
+      <a href="#showcase">Looks</a>
       <a href="#gallery">Gallery</a>
-      <a href="#faq">FAQ</a>
       <a href="#booking">Book now</a>
       <a href="https://www.instagram.com/yusta_makeover/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
     </div>
@@ -663,7 +664,7 @@
     <button class="lightbox-nav lightbox-next" id="lightboxNext" type="button" aria-label="Next image">›</button>
   </div>
 
-  <!-- TOAST NOTIFICATION & FLOATING BOOKING COUNTER -->
+  <!-- TOAST NOTIFICATION & FLOATING SERVICE COUNTER -->
   <div class="booking-toast" id="bookingToast" role="status" aria-live="polite">
     <span id="toastText">Service added ✓</span>
     <a href="#booking" id="toastAction">View Booking (1) ↗</a>
@@ -674,20 +675,47 @@
     <strong id="counterBadge">0</strong>
   </a>
 
-  <!-- FLOATING SOCIAL STACK (CLEAR OF NETLIFY BADGE) -->
-  <div class="floating-socials" aria-label="Quick social links">
+  <!-- FLOATING INSTAGRAM ONLY (CLEAR OF NETLIFY BADGE) -->
+  <div class="floating-socials" aria-label="Instagram link">
     <a class="floating-btn floating-instagram" href="https://www.instagram.com/yusta_makeover/" target="_blank" rel="noopener noreferrer" aria-label="Follow Yusta Makeover on Instagram" title="Instagram">
       <svg viewBox="0 0 24 24" aria-hidden="true">
         <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5Zm8.95 1.35a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4Z"/>
       </svg>
     </a>
-    <a class="floating-btn floating-whatsapp" id="floatingWhatsapp" href="#" target="_blank" rel="noopener noreferrer" aria-label="Chat with Yusta Makeover on WhatsApp" title="WhatsApp">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.72 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.44-8.42Zm-8.46 18.3h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.85 9.85 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.87-9.88 9.87Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.48-1.75-1.65-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.09 3.2 5.07 4.48.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
-      </svg>
-    </a>
   </div>
 
-  <script src="1.js"></script>
+  <!-- MAKEUP KIT SUBMITTING ANIMATION OVERLAY -->
+  <div class="makeup-loader" id="makeupLoader" role="status" aria-live="polite" hidden>
+    <div class="makeup-loader-card">
+      <div class="makeup-kit-scene" aria-hidden="true">
+        <span class="sparkle s1">✦</span>
+        <span class="sparkle s2">✧</span>
+        <span class="sparkle s3">✦</span>
+
+        <div class="kit-item lipstick">
+          <div class="lip-tip"></div>
+          <div class="lip-gold"></div>
+          <div class="lip-base"></div>
+        </div>
+
+        <div class="kit-item brush">
+          <div class="brush-bristles"></div>
+          <div class="brush-ferrule"></div>
+          <div class="brush-handle"></div>
+        </div>
+
+        <div class="kit-item compact">
+          <div class="compact-lid"></div>
+          <div class="compact-powder"></div>
+        </div>
+      </div>
+
+      <h4 id="loaderTitle">Curating your appointment...</h4>
+      <p id="loaderSub">Saving your booking details...</p>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
